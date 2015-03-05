@@ -4,3 +4,7 @@ Welcome to the Compression wiki!
 * Note : move to frequency map , huffman tree not tested yet.
 * class `Encoder` : read a file and build a vector to hold content, for now just limited characters. 
 * class `BitString` : a sequential container to store data in bits, push back only.
+* protocol :
+```cpp
+FrequencyTable|CompressedPart|Remainder
+```
