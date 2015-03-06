@@ -8,4 +8,8 @@ Welcome to the Compression wiki!
 ```cpp
 FrequencyTable|CompressedPart|Remainder
 ```
+-->
+```cpp
+FrequencyTable|CompressedPart|Remainder|RemainderSize
+```
 So the last bits that less than 8 should be append to `Remainder` part without compressing.
