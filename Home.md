@@ -14,4 +14,4 @@ FrequencyTable|CompressedPart|Remainder|RemainderSize
 ```
 So the last bits that less than 8 should be append to `Remainder` part without compressing.
 
-*2 4 (8) 12 16
+* 2 4 (8) 12 16
